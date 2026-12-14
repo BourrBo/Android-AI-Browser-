@@ -1,0 +1,59 @@
+package com.aibrowser.runtime;
+
+/* JADX INFO: compiled from: r8-map-id-8ac42b227e2e3586676017460bf7537ea68b3aec7478eafeda64aa902d91af77 */
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class le1 extends je1 implements tz2 {
+    public static final /* synthetic */ yz2[] t = {new xu4(le1.class, "descriptor", "getDescriptor()Lorg/jetbrains/kotlin/descriptors/PropertyGetterDescriptor;", 0)};
+    public final a35 r = en7.a(null, new ke1(this, 0));
+    public final b73 s = hw2.t(fc3.k, new ke1(this, 1));
+
+    @Override // com.aibrowser.runtime.r25
+    public final r25 M(yy2 yy2Var, fy2 fy2Var) {
+        yy2Var.getClass();
+        fy2Var.getClass();
+        throw new IllegalStateException("Property accessors can only be copied by copying the corresponding property");
+    }
+
+    @Override // com.aibrowser.runtime.ud1
+    public final cf1 V() {
+        return (cf1) Y().k();
+    }
+
+    @Override // com.aibrowser.runtime.ud1
+    public final ck0 W() {
+        yz2 yz2Var = t[0];
+        Object objA = this.r.a();
+        objA.getClass();
+        return (vu4) objA;
+    }
+
+    @Override // com.aibrowser.runtime.je1
+    public final qu4 X() {
+        yz2 yz2Var = t[0];
+        Object objA = this.r.a();
+        objA.getClass();
+        return (vu4) objA;
+    }
+
+    public final boolean equals(Object obj) {
+        return (obj instanceof le1) && qp2.o(Y(), ((le1) obj).Y());
+    }
+
+    @Override // com.aibrowser.runtime.ey2
+    public final String getName() {
+        return l8.j(new StringBuilder("<get-"), Y().s, '>');
+    }
+
+    public final int hashCode() {
+        return Y().hashCode();
+    }
+
+    @Override // com.aibrowser.runtime.r25
+    public final jk0 s() {
+        return (jk0) this.s.getValue();
+    }
+
+    public final String toString() {
+        return "getter of " + Y();
+    }
+}

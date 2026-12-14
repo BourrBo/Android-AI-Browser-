@@ -1,0 +1,35 @@
+package com.aibrowser.runtime;
+
+/* JADX INFO: compiled from: r8-map-id-8ac42b227e2e3586676017460bf7537ea68b3aec7478eafeda64aa902d91af77 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class u87 extends kg7 {
+    private static final u87 zbb;
+    private qg7 zbd = hh7.n;
+
+    static {
+        u87 u87Var = new u87();
+        zbb = u87Var;
+        kg7.d(u87.class, u87Var);
+    }
+
+    @Override // com.aibrowser.runtime.kg7
+    public final Object i(int i, kg7 kg7Var) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
+        }
+        if (i2 == 2) {
+            return new ih7(zbb, "\u0001\u0001\u0000\u0000\u0001\u0001\u0001\u0000\u0001\u0000\u0001\u001b", new Object[]{"zbd", t87.class});
+        }
+        if (i2 == 3) {
+            return new u87();
+        }
+        if (i2 == 4) {
+            return new d87(zbb);
+        }
+        if (i2 != 5) {
+            return null;
+        }
+        return zbb;
+    }
+}

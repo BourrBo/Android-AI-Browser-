@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_tab_count">
+        <item quantity="one">%d open tab</item>
+        <item quantity="other">%d open tabs</item>
+    </plurals>
+    <plurals name="browser_trackers_blocked">
+        <item quantity="one">%d tracker blocked</item>
+        <item quantity="other">%d trackers blocked</item>
+    </plurals>
+    <plurals name="history_metadata">
+        <item quantity="one">%1$s · %2$d visit</item>
+        <item quantity="other">%1$s · %2$d visits</item>
+    </plurals>
+    <plurals name="lock_cooldown">
+        <item quantity="one">Try again in %1$d second.</item>
+        <item quantity="other">Try again in %1$d seconds.</item>
+    </plurals>
+    <plurals name="search_connector_pin_count">
+        <item quantity="one">%d TLS pin</item>
+        <item quantity="other">%d TLS pins</item>
+    </plurals>
+    <plurals name="search_health_summary">
+        <item quantity="one">%1$d%% successful · %2$d ms median · %3$d local sample</item>
+        <item quantity="other">%1$d%% successful · %2$d ms median · %3$d local samples</item>
+    </plurals>
+    <plurals name="search_service_engines">
+        <item quantity="one">%1$d enabled engine</item>
+        <item quantity="other">%1$d enabled engines</item>
+    </plurals>
+    <plurals name="search_service_locales">
+        <item quantity="one">%1$d supported locale</item>
+        <item quantity="other">%1$d supported locales</item>
+    </plurals>
+    <plurals name="search_upstream_warning">
+        <item quantity="one">One upstream engine did not respond. The remaining results are still shown.</item>
+        <item quantity="other">%1$d upstream engines did not respond. The remaining results are still shown.</item>
+    </plurals>
+</resources>

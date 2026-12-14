@@ -1,0 +1,92 @@
+package com.aibrowser.runtime;
+
+/* JADX INFO: compiled from: r8-map-id-8ac42b227e2e3586676017460bf7537ea68b3aec7478eafeda64aa902d91af77 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class qs0 {
+    public static final long A;
+    public static final long B;
+    public static final long C;
+    public static final long D;
+    public static final long E;
+    public static final long F;
+    public static final long G;
+    public static final long H;
+    public static final long I;
+    public static final long J;
+    public static final long a;
+    public static final long b;
+    public static final long c;
+    public static final long d;
+    public static final long e;
+    public static final long f;
+    public static final long g;
+    public static final long h;
+    public static final long i;
+    public static final long j;
+    public static final long k;
+    public static final long l;
+    public static final long m;
+    public static final long n;
+    public static final long o;
+    public static final long p;
+    public static final long q;
+    public static final long r;
+    public static final long s;
+    public static final long t;
+    public static final long u;
+    public static final long v;
+    public static final long w;
+    public static final long x;
+    public static final long y;
+    public static final long z;
+
+    static {
+        long j2 = hh4.q;
+        a = hh4.f;
+        b = hh4.d;
+        c = hh4.m;
+        d = hh4.H;
+        long j3 = hh4.s;
+        e = j3;
+        f = j3;
+        g = hh4.c;
+        h = hh4.g;
+        long j4 = hh4.F;
+        long j5 = hh4.J;
+        i = hh4.D;
+        j = hh4.G;
+        k = hh4.M;
+        long j6 = hh4.Q;
+        l = j6;
+        m = hh4.K;
+        n = hh4.N;
+        o = j3;
+        p = hh4.B;
+        q = hh4.T;
+        long j7 = hh4.X;
+        r = j7;
+        s = hh4.R;
+        long j8 = hh4.U;
+        t = j8;
+        long j9 = hh4.A;
+        u = hh4.y;
+        long j10 = hh4.I;
+        v = j5;
+        w = j10;
+        x = hh4.h;
+        long j11 = hh4.P;
+        y = j6;
+        z = j11;
+        A = hh4.o;
+        B = hh4.k;
+        C = hh4.l;
+        D = hh4.n;
+        E = hh4.i;
+        F = hh4.p;
+        G = j2;
+        long j12 = hh4.W;
+        H = j8;
+        I = j7;
+        J = j12;
+    }
+}

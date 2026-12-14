@@ -1,0 +1,41 @@
+package com.aibrowser.runtime;
+
+/* JADX INFO: compiled from: r8-map-id-8ac42b227e2e3586676017460bf7537ea68b3aec7478eafeda64aa902d91af77 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class gx1 implements ha5 {
+    public final ga5 a;
+
+    public gx1(Throwable th) {
+        this.a = new ga5(this, th, 2);
+    }
+
+    @Override // com.aibrowser.runtime.ha5
+    public final ha5 a() {
+        throw new IllegalStateException("unexpected retry");
+    }
+
+    @Override // com.aibrowser.runtime.ha5
+    public final tz4 b() {
+        throw new IllegalStateException("unexpected call");
+    }
+
+    @Override // com.aibrowser.runtime.ha5
+    public final boolean c() {
+        return false;
+    }
+
+    @Override // com.aibrowser.runtime.ha5
+    public final void cancel() {
+        throw new IllegalStateException("unexpected cancel");
+    }
+
+    @Override // com.aibrowser.runtime.ha5
+    public final ga5 e() {
+        return this.a;
+    }
+
+    @Override // com.aibrowser.runtime.ha5
+    public final ga5 g() {
+        return this.a;
+    }
+}

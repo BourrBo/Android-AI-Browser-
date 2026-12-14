@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="lock_cooldown">
+        <item quantity="one">%1$d सेकंड बाद फिर प्रयास करें।</item>
+        <item quantity="other">%1$d सेकंड बाद फिर प्रयास करें।</item>
+    </plurals>
+</resources>
